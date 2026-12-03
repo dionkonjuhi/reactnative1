@@ -1,0 +1,25 @@
+import React from "react";
+import {createStackNavigator} from '@react-navigation/stack';
+import Home from "../screens/Home";
+import About from "../screens/About";
+
+const Stack = createStackNavigator();
+
+
+const ScreenOptionStyle = {
+    headerStyle:{
+        backgroundColor: 'orange',
+    },
+
+}
+
+const MainStackNavigator = ({navigation}) => {
+    return(
+        <Stack.Navigator screenOptions = {ScreenOptionStyle}>
+            <Stack.Screen name="Home" component={Home}/>
+             <Stack.Screen name="About" component={About}/>
+        </Stack.Navigator>
+    )
+}
+
+export default MainStackNavigator;
